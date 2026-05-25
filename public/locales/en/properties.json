@@ -1,0 +1,75 @@
+{
+  "project": {
+    "empty": "No sprite loaded",
+    "replace": "Replace sprite",
+    "title": "Project",
+    "upload": "Upload sprite"
+  },
+  "background": {
+    "color": "Color",
+    "modes": {
+      "checker": "Checker",
+      "solid": "Solid",
+      "transparent": "Transparent"
+    },
+    "scale": "Scale",
+    "title": "Background"
+  },
+  "export": {
+    "modal": {
+      "cancel": "Cancel",
+      "engineLabel": "Encoding via {{engine}}",
+      "progress": "{{encoded}} / {{total}} frames",
+      "starting": "Preparing frames…",
+      "title": "Exporting {{format}}"
+    },
+    "formats": {
+      "css": "CSS snippet",
+      "cssSubtitle": "Copy @keyframes to clipboard",
+      "gif": "GIF",
+      "gifSubtitle": "Animated .gif via gif.js",
+      "htmlBundle": "HTML bundle",
+      "htmlBundleSubtitle": "Self-contained .zip demo page",
+      "singleFrame": "Single frame PNG",
+      "singleFrameSubtitle": "Current scrubber frame",
+      "spriteStrip": "PNG sprite strip",
+      "spriteStripSubtitle": "Selected frames as one row"
+    },
+    "title": "Export"
+  },
+  "grid": {
+    "columns": "Columns",
+    "offsetX": "Offset X",
+    "offsetY": "Offset Y",
+    "padding": "Padding",
+    "rows": "Rows",
+    "tileHeight": "Tile height",
+    "tileWidth": "Tile width",
+    "title": "Grid"
+  },
+  "timing": {
+    "direction": "Direction",
+    "directions": {
+      "forward": "Forward",
+      "reverse": "Reverse"
+    },
+    "easing": "Easing",
+    "easings": {
+      "cubicBezier": "Cubic bezier",
+      "easeIn": "Ease in",
+      "easeInOut": "Ease in-out",
+      "easeOut": "Ease out",
+      "linear": "Linear",
+      "steps": "Steps"
+    },
+    "empty": "No active sequence — create or select one.",
+    "fps": "FPS",
+    "loop": "Loop",
+    "loops": {
+      "loop": "Loop",
+      "once": "Once",
+      "pingPong": "Ping-pong"
+    },
+    "title": "Timing"
+  }
+}

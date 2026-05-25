@@ -1,0 +1,20 @@
+{
+  "button": {
+    "loading": "loading…"
+  },
+  "modal": {
+    "accept": "Accept",
+    "close": "Close"
+  },
+  "errors": {
+    "generic": "Something went wrong"
+  },
+  "toasts": {
+    "cssCopied": "CSS copied to clipboard",
+    "exportFailed": "Export failed: {{message}}",
+    "frameDownloaded": "Frame {{step}} saved",
+    "gifSaved": "GIF saved",
+    "htmlBundleSaved": "HTML bundle saved",
+    "spriteStripDownloaded": "Sprite strip saved"
+  }
+}

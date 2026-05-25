@@ -1,0 +1,10 @@
+{
+  "upload": {
+    "chooseFile": "choose file",
+    "demoError": "Failed to build demo sprite",
+    "dragHint": "drop a sprite sheet",
+    "formats": "png · webp · avif",
+    "loadDemo": "load demo",
+    "readError": "Failed to read image"
+  }
+}

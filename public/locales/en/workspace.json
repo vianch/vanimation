@@ -1,0 +1,23 @@
+{
+  "panels": {
+    "properties": {
+      "subtitle": "Grid, timing, background, export.",
+      "title": "Properties"
+    },
+    "sequences": {
+      "empty": "Load a sheet to start.",
+      "emptyWithSheet": "No sequences yet — create one.",
+      "title": "Sequences"
+    }
+  },
+  "preview": {
+    "empty": "no sequence yet — open SHEET and click frames to build one",
+    "needsSequence": "create a sequence to start",
+    "title": "preview"
+  },
+  "tabs": {
+    "ariaLabel": "Center pane view",
+    "preview": "preview",
+    "sheet": "sheet"
+  }
+}

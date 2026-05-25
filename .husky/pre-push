@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+
+# Block pushes if production dependencies have high+ severity vulnerabilities
+pnpm run audit

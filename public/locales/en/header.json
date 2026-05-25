@@ -1,0 +1,6 @@
+{
+  "wordmark": "vanimation",
+  "projectLabel": "project",
+  "meta": "{{fileName}} · {{rows}}×{{columns}}",
+  "emptyMeta": "no sheet loaded"
+}

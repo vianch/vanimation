@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+
+# Run staged lint/format
+pnpm exec lint-staged
+
+# Typecheck the whole tree (cheap incremental)
+pnpm run typecheck
+
+# Production build must succeed before every commit
+pnpm run build

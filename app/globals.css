@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #ffffff;
+  --color-panel: #f4f6f9;
+  --color-panel-2: #ffffff;
+  --color-ink: #032d60;
+  --color-ink-2: #706e6b;
+  --color-rule: #d8dde6;
+  --color-rule-2: #b7bfc9;
+  --color-accent: #00a1e0;
+  --color-accent-hover: #0088c7;
+  --color-accent-ink: #ffffff;
+  --color-header-bg: #032d60;
+  --color-header-ink: #ffffff;
+  --color-success: #04844b;
+  --color-warning: #ff9a3c;
+  --color-danger: #c23934;
+  --color-checker-a: #f4f6f9;
+  --color-checker-b: #ffffff;
+}
+
+@layer base {
+  [data-theme="dark"] {
+    --color-bg: #1e1e3f;
+    --color-panel: #252550;
+    --color-panel-2: #2d2d5c;
+    --color-ink: #a599e9;
+    --color-ink-2: #7a6fb8;
+    --color-rule: #3a3a6b;
+    --color-rule-2: #4d4d85;
+    --color-accent: #fad000;
+    --color-accent-hover: #ffe04d;
+    --color-accent-ink: #1e1e3f;
+    --color-header-bg: #15152e;
+    --color-header-ink: #a599e9;
+    --color-success: #3ad900;
+    --color-warning: #ffee80;
+    --color-danger: #ff628c;
+    --color-checker-a: #252550;
+    --color-checker-b: #1e1e3f;
+    --color-selection-bg: #4d21fc;
+    --color-selection-ink: #a599e9;
+  }
+
+  :root {
+    color-scheme: light dark;
+  }
+
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-finlandica), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-display {
+    font-family: var(--font-pixelify), monospace;
+    letter-spacing: 0.02em;
+  }
+
+  *,
+  *::before,
+  *::after {
+    border-color: var(--color-rule);
+  }
+
+  ::selection {
+    background: var(--color-selection-bg, var(--color-accent));
+    color: var(--color-selection-ink, var(--color-accent-ink));
+  }
+
+  button,
+  [role="button"],
+  label[for],
+  summary {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [role="button"][aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  button:focus-visible,
+  [role="button"]:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  img.pixelated,
+  .pixelated {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+}
+
+@layer utilities {
+  .bg-checker {
+    background-image:
+      linear-gradient(45deg, var(--color-checker-a) 25%, transparent 25%),
+      linear-gradient(-45deg, var(--color-checker-a) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, var(--color-checker-a) 75%),
+      linear-gradient(-45deg, transparent 75%, var(--color-checker-a) 75%);
+    background-size: 16px 16px;
+    background-position:
+      0 0,
+      0 8px,
+      8px -8px,
+      -8px 0;
+    background-color: var(--color-checker-b);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

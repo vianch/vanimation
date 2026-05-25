@@ -1,0 +1,18 @@
+{
+  "actions": {
+    "clearAll": "Clear all sequences",
+    "clearAllConfirm": "Remove every sequence from this project?",
+    "delete": "Delete sequence",
+    "duplicate": "Duplicate sequence",
+    "new": "New sequence",
+    "rename": "Rename sequence",
+    "renamePlaceholder": "Sequence name"
+  },
+  "chip": {
+    "frames": "{{count}} frame",
+    "frames_other": "{{count}} frames",
+    "fps": "{{fps}} fps"
+  },
+  "empty": "No sequences yet. Click + to create one or pick a frame on the sheet.",
+  "title": "Sequences"
+}

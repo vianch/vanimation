@@ -1,0 +1,22 @@
+{
+  "controls": {
+    "goToEnd": "Go to last frame",
+    "goToStart": "Go to first frame",
+    "pause": "Pause",
+    "play": "Play",
+    "stepBack": "Step back",
+    "stepForward": "Step forward"
+  },
+  "fpsLabel": "{{fps}} fps",
+  "scrubber": {
+    "ariaLabel": "Scrub through frames"
+  },
+  "stepLabel": "Frame {{step}} of {{total}}",
+  "timeline": {
+    "clearAll": "Clear timeline",
+    "clearAllConfirm": "Remove every frame from this sequence?",
+    "empty": "Click frames on the sheet to build a sequence.",
+    "title": "Timeline",
+    "removeFrame": "Remove frame at step {{step}}"
+  }
+}
