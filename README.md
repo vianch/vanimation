@@ -1,6 +1,11 @@
 # vanimation
 
-Web-native sprite-sheet animator. Slice a PNG sheet, build named sequences, preview live, export GIF / MP4 / WebM / CSS / HTML.
+Web-native sprite-sheet animator. Slice a PNG sheet, build named sequences, preview live, export GIF / CSS / HTML.
+
+<img width="1883" height="997" alt="Screenshot 2026-05-25 at 15 32 40" src="https://github.com/user-attachments/assets/b1781ff4-a49d-4a05-b59b-e1dcb7c037da" />
+<img width="1884" height="992" alt="Screenshot 2026-05-25 at 15 32 46" src="https://github.com/user-attachments/assets/9a5db237-75ba-495d-9588-55aa47bd2617" />
+<img width="1875" height="1138" alt="Screenshot 2026-05-25 at 15 34 00" src="https://github.com/user-attachments/assets/47d2fa5f-7875-4d22-a695-f3a0b5fc8ac5" />
+
 
 ## Tech
 
